@@ -1,9 +1,9 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.4.0/HungryBear-win64-v0.4.0.zip",
-  "sha256": "0e51e1d5a3ade7c15a5c80d17852b56faf3187bcf20492b56df8eb83f6ed1f1b",
+  "version": "0.5.0",
+  "url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.5.0/HungryBear-win64-v0.5.0.zip",
+  "sha256": "9b4d4f448c68329f0c08ccb2baf2f6337243f3ead9ce68d23fb37e1641927b9d",
   "exe": "HungryBear.exe",
-  "notes": "v0.4.0: нормальные лапы медведя от первого лица — мохнатые, с подушечками и когтями; анимации удара со следом когтей, рыбалки (рыба в лапе), подбора, еды, ранения и рёва; броня видна на лапах. Больше деталей в мире, новые звуки, сочнее HUD и инвентарь.",
-  "source_url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.4.0/HungryBear-source-v0.4.0.zip",
-  "source_sha256": "37cc1404323634957d3c989756a3f1017c0890e998abfefe5e968c3a2ea096be"
+  "notes": "v0.5.0: естественные лапы от первого лица, кролики и лисы, 7 видов грибов с бустами и дебаффами (пятна, галлюцинации, путаница), меховая одежда, листва больше не закрывает камеру.",
+  "source_url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.5.0/HungryBear-source-v0.5.0.zip",
+  "source_sha256": "72166bc115aa4bd23e339b1b237e17455e287fe2a9d64ccf82d89afe436d93a6"
 }

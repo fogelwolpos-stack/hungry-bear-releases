@@ -1,6 +1,6 @@
 # Голодный Медведь — релизы
 
-Последняя версия: **v0.4.0** — [скачать](https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/tag/v0.4.0)
+Последняя версия: **v0.5.0** — [скачать](https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/tag/v0.5.0)
 
 Здесь лежат готовые сборки игры, архив исходников и `manifest.json` для лаунчера.
 
