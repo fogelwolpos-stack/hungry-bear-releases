@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.3.0/HungryBear-win64-v0.3.0.zip",
-  "sha256": "02431a4e5c8f6b2fb92d8c55b423beb23c0d99c42a5ad0908ee0282a8e801ceb",
+  "version": "0.4.0",
+  "url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.4.0/HungryBear-win64-v0.4.0.zip",
+  "sha256": "0e51e1d5a3ade7c15a5c80d17852b56faf3187bcf20492b56df8eb83f6ed1f1b",
   "exe": "HungryBear.exe",
-  "notes": "Обновление v0.3.0!\n• Кооп с синхронизацией: медведи друзей, сундуки, время суток, тревога и броня\n• 3D-меню и настройки\n• Звук и музыка\n• Брызги, прыгающий лосось и смешная физика\n• Прогрессия до босса, баланс, оптимизация",
-  "source_url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.3.0/HungryBear-source-v0.3.0.zip",
-  "source_sha256": "7583c215aac2071f83ff87821aec793e3e0061fbe6b94251618e8a6218c8a090"
+  "notes": "v0.4.0: нормальные лапы медведя от первого лица — мохнатые, с подушечками и когтями; анимации удара со следом когтей, рыбалки (рыба в лапе), подбора, еды, ранения и рёва; броня видна на лапах. Больше деталей в мире, новые звуки, сочнее HUD и инвентарь.",
+  "source_url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.4.0/HungryBear-source-v0.4.0.zip",
+  "source_sha256": "37cc1404323634957d3c989756a3f1017c0890e998abfefe5e968c3a2ea096be"
 }
