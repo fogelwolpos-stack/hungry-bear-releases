@@ -3,5 +3,7 @@
   "url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.3.0/HungryBear-win64-v0.3.0.zip",
   "sha256": "02431a4e5c8f6b2fb92d8c55b423beb23c0d99c42a5ad0908ee0282a8e801ceb",
   "exe": "HungryBear.exe",
-  "notes": "Обновление v0.3.0!\n• Кооп с синхронизацией: медведи друзей, сундуки, время суток, тревога и броня\n• 3D-меню и настройки\n• Звук и музыка\n• Брызги, прыгающий лосось и смешная физика\n• Прогрессия до босса, баланс, оптимизация"
+  "notes": "Обновление v0.3.0!\n• Кооп с синхронизацией: медведи друзей, сундуки, время суток, тревога и броня\n• 3D-меню и настройки\n• Звук и музыка\n• Брызги, прыгающий лосось и смешная физика\n• Прогрессия до босса, баланс, оптимизация",
+  "source_url": "https://github.com/fogelwolpos-stack/hungry-bear-releases/releases/download/v0.3.0/HungryBear-source-v0.3.0.zip",
+  "source_sha256": "7583c215aac2071f83ff87821aec793e3e0061fbe6b94251618e8a6218c8a090"
 }
